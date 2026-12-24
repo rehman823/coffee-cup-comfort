@@ -6,7 +6,7 @@ import Products from './pages/products'
 import ProductDetail from './pages/ProductDetail'
 import Cart from './pages/cart'
 import Checkout from './pages/checkout'
-import About from './pages/About'
+import About from './pages/about'
 import Contact from './pages/contact'
 
 function App() {
