@@ -2,12 +2,12 @@ import { Routes, Route } from 'react-router-dom'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import Home from './pages/home'
-import Products from './pages/Products'
+import Products from './pages/products'
 import ProductDetail from './pages/ProductDetail'
-import Cart from './pages/Cart'
-import Checkout from './pages/Checkout'
+import Cart from './pages/cart'
+import Checkout from './pages/checkout'
 import About from './pages/About'
-import Contact from './pages/Contact'
+import Contact from './pages/contact'
 
 function App() {
   return (
